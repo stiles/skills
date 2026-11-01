@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+<g id="background"><rect width="1080" height="1920" fill="#11151b"/></g>
+<g id="app-ui" fill="#ff5050" fill-opacity="0.16" stroke="#ff5050" stroke-width="2">
+<rect x="0" y="0" width="1080" height="320"/>
+<rect x="910" y="355" width="170" height="73"/>
+<rect x="928" y="1100" width="152" height="608"/>
+<rect x="0" y="1708" width="1080" height="212"/>
+</g>
+<g id="center-line"><line x1="0" y1="1014" x2="1080" y2="1014" stroke="#aaa" stroke-width="1" stroke-dasharray="6 8"/></g>
+<g id="safe-area">
+<rect x="63" y="369" width="833" height="1290" fill="none" stroke="#49d2c3" stroke-width="3" stroke-dasharray="14 10"/>
+</g>
+<g id="zones" font-family="Arial, sans-serif" font-size="26">
+<rect x="63" y="369" width="833" height="256" fill="#4fd1c5" fill-opacity="0.12" stroke="#4fd1c5" stroke-width="2"/>
+<text x="79" y="407" fill="#4fd1c5">Header 833 × 256: kicker, title (2 lines) or title and dek</text>
+<rect x="63" y="637" width="833" height="833" fill="#f6a623" fill-opacity="0.10" stroke="#f6a623" stroke-width="2"/>
+<text x="79" y="675" fill="#f6a623">Stage 833 × 833: map only, same on every slide</text>
+<rect x="63" y="1482" width="833" height="177" fill="#8ab4f8" fill-opacity="0.12" stroke="#8ab4f8" stroke-width="2"/>
+<text x="79" y="1520" fill="#8ab4f8">Footer 833 × 177: cue or fact, then source</text>
+</g>
+<g id="globe-zones" visibility="hidden" font-family="Arial, sans-serif" font-size="26">
+<rect x="63" y="379" width="833" height="170" fill="#4fd1c5" fill-opacity="0.12" stroke="#4fd1c5" stroke-width="2"/>
+<text x="79" y="417" fill="#4fd1c5">Globe header 833 × 170: kicker, one-line title</text>
+<rect x="30" y="561" width="900" height="900" fill="#f6a623" fill-opacity="0.10" stroke="#f6a623" stroke-width="2"/>
+<circle cx="480" cy="1011" r="445" fill="none" stroke="#f6a623" stroke-width="2" stroke-dasharray="10 8"/>
+<text x="46" y="599" fill="#f6a623">Globe stage 900 × 900: full disk</text>
+<rect x="63" y="1473" width="833" height="177" fill="#8ab4f8" fill-opacity="0.12" stroke="#8ab4f8" stroke-width="2"/>
+<text x="79" y="1511" fill="#8ab4f8">Globe footer 833 × 177: cue and scoring, or fact, then source</text>
+</g>
+<g id="labels" fill="#aaa" font-family="Arial, sans-serif" font-size="30">
+<text x="63" y="60">Cropped, then search bar (caption panel with music line)</text>
+<text x="944" y="1150" font-size="24">Button rail</text>
+<text x="63" y="1780">Caption panel (starts y=1748 without a music line)</text>
+<text x="63" y="1005" font-size="22">Center of the visible area, y=1014</text>
+</g>
+</svg>
