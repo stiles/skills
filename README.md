@@ -58,6 +58,7 @@ Set `disable-model-invocation: true` when the skill should load only if named ex
 | Skill | Purpose |
 |-------|---------|
 | [ai-writing](ai-writing/) | Avoid common LLM writing tells in docs, READMEs, copy and other prose |
+| [context-transfer](context-transfter) | Enable another coding assistant to continue with minimal rediscovery |
 | [fecfile](fecfile/) | Analyze FEC campaign finance filings (contributions, disbursements, committees) |
 | [gis-datasets](gis-datasets/) | Defaults for stilesdata.com/gis, gis/korea and la-geography layers |
 | [graphics-style](graphics-style/) | Chart and map design standards (Roboto charts, chorokit / Barlow maps) |
