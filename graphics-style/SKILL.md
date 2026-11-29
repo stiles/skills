@@ -1,10 +1,10 @@
 ---
 name: graphics-style
 description: >-
-  Editorial design standards for charts, maps and data graphics in D3,
+  Personal editorial design standards for charts, maps and data graphics in D3,
   Matplotlib, Seaborn, Altair, CSS and chorokit. Use when creating or styling
   graphics, selecting palettes, setting typography, designing legends,
-  annotating data or choosing map projections.
+  annotating data or choosing map projections. 
 metadata:
   short-description: Editorial chart and map design standards
 ---
