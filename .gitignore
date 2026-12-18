@@ -220,3 +220,8 @@ __marimo__/
 # macOS
 .DS_Store
 **/.DS_Store
+
+# Managed by other tools, not part of this repo
+synced/
+.trash/
+rex/
