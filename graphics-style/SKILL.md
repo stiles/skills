@@ -104,4 +104,4 @@ Prefer chorokit when already used by the project. Override its bundled Barlow fo
 
 ## Before delivery
 
-Inspect the rendered graphic at intended sizes. Check clipping, overlap, typography, scale domains, units, legend correspondence, missing values, contrast and source attribution. Prefer project-specific reusable style tokens over duplicated configuration.
+Finish all planned edits, then render and inspect the graphic once at its intended sizes. Check clipping, overlap, typography, scale domains, units, legend correspondence, missing values, contrast and source attribution in that single pass. If something is broken, fix every problem together and recheck once. Do not re-render for minor polish; mention remaining issues instead. Prefer project-specific reusable style tokens over duplicated configuration.

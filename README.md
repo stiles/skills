@@ -61,7 +61,7 @@ Set `disable-model-invocation: true` when the skill should load only if named ex
 | [context-transfer](context-transfter) | Enable another coding assistant to continue with minimal rediscovery |
 | [fecfile](fecfile/) | Analyze FEC campaign finance filings (contributions, disbursements, committees) |
 | [gis-datasets](gis-datasets/) | Defaults for stilesdata.com/gis, gis/korea and la-geography layers |
-| [graphics-style](graphics-style/) | Chart and map design standards (Roboto charts, chorokit / Barlow maps) |
+| [graphics-style](graphics-style/) | Chart and map design standards (Inter typography, custom palettes, chorokit maps) |
 | [hangarbay](hangarbay/) | Query FAA aircraft registry by N-number, owner or fleet |
 | [jupyter-notebook](jupyter-notebook/) | Scaffold JupyterLab notebooks with uv, live fetches and the `_template` layout |
 | [stock-market](stock-market/) | Fetch stock prices, indices, commodities, Fear & Greed and economic indicators |

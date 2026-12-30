@@ -46,7 +46,7 @@ Density matters: one word is weak evidence; a cluster is a strong tell. Do not b
 
 ### Common across eras
 
-additionally (esp. sentence-initial), align with, boasts, bolstered, crucial, delve, emphasizing, enduring, enhance, fostering, garner, highlight (verb), interplay, intricate/intricacies, key (adj), landscape (abstract noun), meticulous/meticulously, pivotal, robust, showcase, tapestry (abstract), testament, underscore (verb), valuable, vibrant
+additionally (esp. sentence-initial), align with, boasts, bolstered, crucial, delve, emphasizing, enduring, enhance, fostering, garner, groundbreaking, highlight (verb), interplay, intricate/intricacies, key (adj), landscape (abstract noun), invaluable, meticulous/meticulously, nuanced, pivotal, robust, seamless, showcase, tapestry (abstract), testament, underscore (verb), utilize, valuable, vibrant
 
 ### Prefer instead
 
